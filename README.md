@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Mahoro Christella! 👋
 
-<!--
-**mahorochristella-cell/mahorochristella-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electrical Power Engineering Graduate | 🐍 Python Learner | 🤖 AI & Technology Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an Electrical Power Engineering graduate from the University of Rwanda, interested in technology, programming, and artificial intelligence. I enjoy learning, solving problems, and exploring how technology can improve real-world systems.
+
+## ⚡ Electrical Power Engineering
+- Interest in power generation, transmission, and distribution
+- Practical exposure to substations, switchgear, and protection systems
+- Final-year project: Automatic Power Factor Correction (APFC) System
+
+## 🐍 Programming & Technical Tools
+- Python (currently learning)
+- MATLAB/Simulink
+- AutoCAD
+- Proteus
+- Arduino
+- Microsoft Excel
+
+## 🤖 AI & Technology
+- Certified Prompt & Response Evaluator through micro1
+- Interested in AI evaluation and data quality
+- Exploring AI tools and AI-assisted development
+
+## 🌱 Currently Learning
+- Python programming
+- Software development fundamentals
+- AI tools and applications
+
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/christella-mahoro-582560249
+- GitHub: https://github.com/mahorochristella-cell
+
+✨ Always learning, building, and growing.
